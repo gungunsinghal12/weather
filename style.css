@@ -1,0 +1,76 @@
+/* General body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  max-width: 500px;
+}
+
+/* Heading */
+h1 {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Form styling */
+form.change-location {
+  margin-bottom: 2rem;
+}
+
+form input {
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  text-align: center;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+/* Card styling */
+.card {
+  border: none;
+  overflow: hidden;
+}
+
+.card img.time {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Weather icon */
+.icon {
+  width: 100px;
+  height: 100px;
+  margin-top: -50px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+  width: 70%;
+  height: auto;
+}
+
+/* Details text */
+.details {
+  padding: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
